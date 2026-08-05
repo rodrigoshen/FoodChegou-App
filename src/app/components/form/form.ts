@@ -1,7 +1,8 @@
-import { Component, signal } from '@angular/core';
-import { email, form, FormField } from '@angular/forms/signals';
+import { Component } from '@angular/core';
 import { FormControl, FormGroup, Validators, ReactiveFormsModule } from '@angular/forms';
-
+import { inject } from '@angular/core';
+import { EmailService } from '../../api/services/email/email.services';
+import { EmailServiceParams } from '../../api/services/email/email.services';
 
 @Component({
   selector: 'app-form',
@@ -10,6 +11,8 @@ import { FormControl, FormGroup, Validators, ReactiveFormsModule } from '@angula
   styleUrl: './form.css',
 })
 export class Form {
+
+  emailService = inject(EmailService);
 
   loginForm = new FormGroup({
     name : new FormControl<string>("", Validators.required),
@@ -23,7 +26,12 @@ export class Form {
 
     const credentials = this.loginForm; 
     console.log("Logging in with: ", credentials);
+
+    this.emailService.sendEmail({
+      name : credentials.value.name,
+      email : credentials.value.email,
+      description : credentials.value.description
+    } as EmailServiceParams); ;
   
   }
-    // e.g await this.authService.login(credencials);
 }

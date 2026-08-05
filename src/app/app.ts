@@ -1,13 +1,12 @@
-import { Component, signal } from '@angular/core';
-import { Form } from './form/form';
+import { Component } from '@angular/core';
+import { Header } from "./components/header/header";
+import { Footer } from "./components/footer/footer";
+import { RouterOutlet } from "@angular/router";
 
 @Component({
   selector: 'app-root',
-  imports: [Form],
+  imports: [Header, Footer, RouterOutlet],
   templateUrl : "./app.html",
   styleUrl: './app.css',
 })
-export class App {
-  
-
-}
+export class App {}

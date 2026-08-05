@@ -14,8 +14,40 @@ O projeto seguirá o padrão adotado pela documentação do Angular versão 22, 
 
 ---
 
+### Tecnologias Utilizadas 
+
+`EmailJS`<br/>
+feita para o envio de e-mails através da nuvem, foi utilizada no formúlario de contato
+```bash
+# Instalação da tecnologia
+npm install --save @emailjs/browser 
+```
+`@angular/material`<br/>
+biblioteca do angular feito para icones de aplicativos web de maneira fácil e rápida
+```bash
+# Instalação da tecnologia
+ng add @angular/material
+
+# Caso tenha o angular/cli instalado em sua maquina
+```
+
+`Angular icons`<br/>
+biblioteca para ícones no angular de maneira simples e prática
+```bash
+# Instalação da tecnologia
+npm install @ng-icons/core 
+```
+---
+
 ### Comandos da aplicação
 
+Instalação dos arquivos da aplicação
+```bash
+# comando para instalar os arquivos
+npm install
+```
+
+---
 Inicialização da aplicação
 ```bash
 # Iniciar a aplicação

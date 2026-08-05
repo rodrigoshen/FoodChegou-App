@@ -1,0 +1,121 @@
+@if ( currentUrl === "/about" ) {
+    <section
+    class="about-us relative md:mt-0 max-md:h-[150vh] max-[400px]:-mt-50 max-[450px]:mt-0 "
+>
+        <div
+            class="bg-white flex flex-row max-md:flex-col justify-between items-center w-250 max-md:w-auto max-md:h-[120vh] max-[400px]:h-[140vh] max-md:justify-center h-140 gap-5 p-4"
+        >
+            <div>  
+                    @if (getWindowValue() > 768) {
+                                <img
+                            ngSrc="/images/bag.png"
+                            alt="bag-image"
+                            width="2000"
+                            height="2000"
+                        />
+                    } @else  {
+                        <img
+                            ngSrc="/images/bag.png"
+                            alt="bag-image"
+                            width="1200"
+                            height="1200"
+                        />
+                    }
+            </div>
+            <div
+                class="flex flex-col items-start justify-center gap-18"
+            >
+                <div
+                    class="flex flex-col items-start justify-center"
+                >
+                    <h1
+                        class="text-3xl font-bold"
+                    >
+                        Chegou o FoodChegou
+                    </h1>
+                    <h2
+                        class="text-xl opacity-50"
+                    >
+                        Agora sua comida chega na sua casa em minutos
+                    </h2>
+                </div>
+                <div>
+                    <p>
+                        Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has<br/><br/>
+
+        survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+
+                    </p>
+                </div>
+                <div>
+                    <button
+                        class="text-white bg-blue-600 hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-primary-300 font-medium text-sm px-10 py-2.5 text-center dark:bg-primary-600 dark:hover:bg-blue-700 dark:focus:ring-primary-800"
+                    >
+                        Leia Sobre
+                    </button>
+                </div>
+            </div>
+        </div>
+</section>
+} @else {
+    <section
+    class="about-us relative md:-mt-145 max-md:h-[150vh] max-[400px]:-mt-50 max-[450px]:-mt-100 "
+>
+        <div
+            class="bg-white flex flex-row max-md:flex-col justify-between items-center w-250 max-md:w-auto max-md:h-[120vh] max-[400px]:h-[140vh] max-md:justify-center h-140 gap-5 p-4"
+        >
+            <div>  
+                    @if (getWindowValue() > 768) {
+                                <img
+                            ngSrc="/images/bag.png"
+                            alt="bag-image"
+                            width="2000"
+                            height="2000"
+                        />
+                    } @else  {
+                        <img
+                            ngSrc="/images/bag.png"
+                            alt="bag-image"
+                            width="1200"
+                            height="1200"
+                        />
+                    }
+            </div>
+            <div
+                class="flex flex-col items-start justify-center gap-18"
+            >
+                <div
+                    class="flex flex-col items-start justify-center"
+                >
+                    <h1
+                        class="text-3xl font-bold"
+                    >
+                        Chegou o FoodChegou
+                    </h1>
+                    <h2
+                        class="text-xl opacity-50"
+                    >
+                        Agora sua comida chega na sua casa em minutos
+                    </h2>
+                </div>
+                <div>
+                    <p>
+                        Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has<br/><br/>
+
+        survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+
+                    </p>
+                </div>
+                <div>
+                    <button
+                        class="text-white bg-blue-600 hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-primary-300 font-medium text-sm px-10 py-2.5 text-center dark:bg-primary-600 dark:hover:bg-blue-700 dark:focus:ring-primary-800"
+                    >
+                        Leia Sobre
+                    </button>
+                </div>
+            </div>
+        </div>
+</section>
+}
+
+

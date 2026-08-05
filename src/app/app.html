@@ -1,3 +1,18 @@
-<main>
-  <app-form/>
-</main>
+<div
+  class="overflow-x-hidden"
+>
+  <main 
+    class="max-md:flex flex-col justify-center items-center"
+  >
+    <app-header/>
+    <router-outlet/>
+    <app-footer/>
+  </main>
+  <div
+          class=" text-white flex items-center justify-center bg-[#4727CD] w-full h-20 max-md:h-10"
+      >
+          <p>
+              Copyright © 2026 All rights Reserved Comapny Name
+          </p>
+  </div>
+</div>

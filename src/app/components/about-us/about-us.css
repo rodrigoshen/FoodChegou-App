@@ -1,0 +1,11 @@
+.about-us {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+
+    background-image: url("../../../../public/images/background/about-us-background.png");
+    background-size: cover;
+    background-position: center;
+}

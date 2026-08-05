@@ -1,5 +1,5 @@
 :root {
-    
+    overflow-x: hidden;
 }
 
 @theme inline {
@@ -10,7 +10,5 @@
 
 main {
     background-color: #FEFF83;
-    min-height: 100vh;
-    padding: 1rem;
 }
 
