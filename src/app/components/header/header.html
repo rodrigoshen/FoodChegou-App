@@ -8,19 +8,16 @@
         >        
     </div>
 
-
         <div
-            class="bg-amber-100 fixed top-0 left-0 w-screen h-16"
-            id=""
+            class="header-background bg-transparent transition-all fixed top-0 left-0 w-screen h-16 z-20 md:hidden"
         >
             <button
-                class="md:hidden flex items-center fixed top-3 left-3 right-10 w-10 h-10 z-20"
-                (click)="toggleCollapse()"
-                >
-                    <ng-icon name="heroBars3" size="50"/>
-            </button>
-        </div>
-        
+                    class="md:hidden flex items-center fixed top-3 left-3 right-10 w-10 h-10 z-20"
+                    (click)="toggleCollapse()"
+                    >
+                        <ng-icon name="heroBars3" size="50"/>
+                </button>
+        </div>       
     
 
     <nav

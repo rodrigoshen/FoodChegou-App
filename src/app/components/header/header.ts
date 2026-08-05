@@ -1,4 +1,4 @@
-import { Component, Inject, PLATFORM_ID } from '@angular/core';
+import { Component, Inject, signal, PLATFORM_ID, WritableSignal } from '@angular/core';
 import { isPlatformBrowser } from "@angular/common";
 import { NgOptimizedImage, NgClass } from '@angular/common';
 import { navData, NavItem } from './nav-data';
@@ -39,7 +39,6 @@ export class Header {
   collapsed = false;
   navData : NavItem[] = navData;
   screenWidth : number = 0;
-  scrollY : number = 0;
   
   constructor( 
     private elementRef : ElementRef,
@@ -74,15 +73,28 @@ export class Header {
     if(!clickedInside) {
       this.collapsed = false;
     }
-    
   }
 
-  @HostListener('window:scroll', ['$event'])
-  getHeightValue(event : Event) : number  {
-  
-    this.scrollY = window.scrollY
-    return this.scrollY;
-  }
+    @HostListener('document:scroll', ['$event'])
+    onSlideEvent(event : Event) {
 
+    addEventListener("scroll", () => {
+      
+      const headerBackground = document.getElementsByClassName("header-background");
+
+      if (window.scrollY > 200 ) {
+      
+       headerBackground[0].classList.add("scrolled");
+
+      } else {
+        
+        headerBackground[0].classList.remove("scrolled");
+
+      }
+      
+    });
     
+    
+   }
+
   }

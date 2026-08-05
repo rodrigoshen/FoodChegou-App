@@ -1,0 +1,9 @@
+.header-background.scrolled {
+
+   backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    
+    background-color: rgba(254, 243, 198, 0.5);
+    
+
+}
