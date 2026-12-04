@@ -39,6 +39,13 @@ npm install @ng-icons/core
 ```
 ---
 
+`Motion`<br/>
+Biblioteca simples com javascript para animações complexas na web
+```bash
+# Instalação da tecnologia
+npm install motion 
+```
+
 ### Comandos da aplicação
 
 Instalação dos arquivos da aplicação

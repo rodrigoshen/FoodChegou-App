@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { NgIcon, provideIcons } from '@ng-icons/core';
-import { ionStarOutline } from "@ng-icons/ionicons"
+import { ionStar, ionStarOutline } from "@ng-icons/ionicons"
 
 @Component({
   selector: 'app-sponsors',
@@ -8,7 +8,8 @@ import { ionStarOutline } from "@ng-icons/ionicons"
   templateUrl: './sponsors.html',
   styleUrl: './sponsors.css',
   viewProviders : [provideIcons({
-    ionStarOutline
+    ionStarOutline,
+    ionStar
   })]
 })
 export class Sponsors {

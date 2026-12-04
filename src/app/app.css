@@ -10,5 +10,12 @@
 
 main {
     background-color: #FEFF83;
+    scroll-behavior: smooth;
 }
+
+html {
+    scroll-behavior: smooth;
+}
+
+
 

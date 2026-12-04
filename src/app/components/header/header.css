@@ -7,3 +7,86 @@
     
 
 }
+
+
+
+.logo {
+    animation: slideToRight 0.6s;
+}
+
+nav {
+    animation: slideToLeft 0.6s;
+}
+
+@media screen and ( max-width: 800px ) {
+    
+    nav {
+        animation: none;
+    }
+
+    .logo {
+    animation: slideToTop  0.5s;
+    
+    }
+
+}
+
+@keyframes slideToTop {
+    
+    from {
+        transform: translateY(-200px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideToLeft {
+
+    from {
+        transform: translateX(200px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+    
+}
+
+@keyframes slideToRight {
+
+    from {
+        transform: translateX(-200px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+    
+}
+
+
+/* @keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+
+    75% {
+        transform: scale(1.05);
+    }
+
+    100% {
+        transform: scale(1.0);
+    }
+} */

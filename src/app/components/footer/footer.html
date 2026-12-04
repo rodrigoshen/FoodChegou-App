@@ -1,32 +1,52 @@
 <footer
-    class="flex flex-row max-md:flex-col justify-around items-start max-md:justify-center max-md:gap-5 max-md:min-h-screen bg-[#fff] w-screen max-md:items-center pt-4 pb-4 md:pt-8 md:pb-8"
+    id="footer"  
+    class="footer flex flex-row max-md:flex-col justify-around items-start max-md:justify-start max-md:gap-5 max-md:min-h-screen bg-[#fff] w-screen max-md:items-start pt-4 pb-4 md:pt-8 md:pb-8 max-md:p-4"
 >
     <app-form/>
-    <div>
-        <h2
-            class="text-3xl font-bold"
+    <div
+        class="flex flex-col gap-4"
+    >
+        <div
+            class="flex flex-col"
         >
-            Rotas da Web
-        </h2>
-        <h3 class="text-xl opacity-50">
-            Tudo sobre nossas páginas
-        </h3>
-        <ul>
-            <li>
+            <h2
+                class="text-3xl font-bold"
+            >
+                Rotas da Web
+            </h2>
+            <h3 class="text-xl opacity-50">
+                Tudo sobre nossas páginas
+            </h3>
+        </div>
+            
+        <ul
+            class="flex flex-col gap-2"
+        >
+            <a 
+                routerLink="/"
+            >
                 Home
-            </li>
-            <li>
+            </a>
+            <a 
+                routerLink="/about"
+            >
                 About Us
-            </li>
-            <li>
+            </a>
+            <a 
+                routerLink="/features"
+            >
                 Feature
-            </li>
-            <li>
+            </a>
+            <a 
+                routerLink="/purchase"
+            >
                 Purchase
-            </li>
-            <li>
+            </a>
+            <a 
+                routerLink="/contact"
+            >
                 Contact Us
-            </li>
+            </a>
         </ul>
     </div>
     <div>

@@ -1,0 +1,54 @@
+
+.phone {
+    animation: slideToBottonPhone 0.7s ;
+}
+
+h1 {
+    animation: slideToRight 0.5s;
+}
+
+h2 {
+    animation: slideToRightOpacity50 0.8s;
+}
+
+@keyframes slideToBottonPhone {
+
+    from {
+        transform: translateY(500px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    
+}
+
+@keyframes slideToRight {
+
+    from {
+        transform: translateX(-200px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    
+}
+
+@keyframes slideToRightOpacity50 {
+
+    from {
+        transform: translateX(-200px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 0.5;
+    }
+    
+}

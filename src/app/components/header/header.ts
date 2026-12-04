@@ -78,23 +78,21 @@ export class Header {
     @HostListener('document:scroll', ['$event'])
     onSlideEvent(event : Event) {
 
-    addEventListener("scroll", () => {
-      
-      const headerBackground = document.getElementsByClassName("header-background");
-
-      if (window.scrollY > 200 ) {
-      
-       headerBackground[0].classList.add("scrolled");
-
-      } else {
+      addEventListener("scroll", () => {
         
-        headerBackground[0].classList.remove("scrolled");
+        const headerBackground = document.getElementsByClassName("header-background");
 
-      }
-      
-    });
-    
-    
-   }
+        if (window.scrollY > 200 ) {
+        
+        headerBackground[0].classList.add("scrolled");
+
+        } else {
+          
+          headerBackground[0].classList.remove("scrolled");
+
+        }
+        
+      });
+    }
 
   }

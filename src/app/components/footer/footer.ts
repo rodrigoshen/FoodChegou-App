@@ -4,10 +4,11 @@ import { NgOptimizedImage } from "@angular/common";
 import { NgIcon, provideIcons } from "@ng-icons/core";
 import { heroPhone } from '@ng-icons/heroicons/outline';
 import { ionMailOutline } from "@ng-icons/ionicons"
+import { RouterLink } from "@angular/router";
 
 @Component({
   selector: 'app-footer',
-  imports: [Form, NgOptimizedImage, NgIcon],
+  imports: [Form, NgOptimizedImage, NgIcon, RouterLink],
   templateUrl: './footer.html',
   styleUrl: './footer.css',
   viewProviders: [ provideIcons({
