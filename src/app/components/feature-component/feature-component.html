@@ -1,0 +1,82 @@
+<!-- features-section.component.html -->
+<section class=" font-sans text-white">
+  <div class="mx-auto flex max-w-6xl flex-col gap-20 px-6 py-12 md:gap-28 md:px-10 md:py-16">
+
+    <!-- Bloco 1: imagem à esquerda, texto à direita -->
+    <article class="grid items-center gap-8 md:grid-cols-2 md:gap-16">
+      <img
+        src="images/woman.png"
+        alt="Mulher sorrindo ao receber um pedido de entrega"
+        class="h-64 w-full object-cover md:h-80"
+      />
+
+      <div class="flex flex-col gap-4 md:max-w-md">
+        <h2 class="text-3xl font-bold leading-tight md:text-4xl">
+          Fome chegou?<br />
+          O FoodChegou também.
+        </h2>
+
+        <p class="text-xs leading-relaxed text-[#B9A8F5]">
+          Peça pelos melhores restaurantes da cidade e acompanhe cada
+          etapa do seu pedido em tempo real. Do lanche rápido ao jantar
+          completo, a gente leva até você, quentinho e sem complicação.
+        </p>
+
+        <ul class="mt-2 flex flex-col gap-4">
+          <li class="flex items-center gap-4">
+            <ng-icon name="ionHourglassOutline" class="flex items-center" size="25"></ng-icon>
+            <span class="text-xs text-[#B9A8F5]">Acompanhe seu pedido em tempo real</span>
+          </li>
+          <li class="flex items-center gap-4">
+            <ng-icon name="ionBicycleOutline" class="flex items-center" size="25"></ng-icon>
+            <span class="text-xs text-[#B9A8F5]">Entrega rápida com estimativa de tempo</span>
+          </li>
+          <li class="flex items-center gap-4">
+            <ng-icon name="ionCardOutline" class="flex items-center" size="25"></ng-icon>
+            <span class="text-xs text-[#B9A8F5]">Pagamento por Pix, cartão ou na entrega</span>
+          </li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- Bloco 2: texto à esquerda, imagem à direita -->
+    <article class="grid items-center gap-8 md:grid-cols-2 md:gap-16">
+      <div class="order-2 flex flex-col gap-4 md:order-1 md:max-w-md">
+        <h2 class="text-3xl font-bold leading-tight md:text-4xl">
+          Um dos melhores<br />
+          sites de entrega
+        </h2>
+
+        <p class="text-xs leading-relaxed text-[#B9A8F5]">
+          Do ponto saudável ao lanche rápido, o FoodChegou reúne opções
+          para todos os gostos e momentos. Filtre por categoria, descubra
+          novidades e peça em poucos toques.
+        </p>
+
+        <ul class="mt-2 flex flex-col gap-4">
+          <li class="flex items-center gap-4">
+            <ng-icon name="ionRestaurantOutline" class="flex items-center" size="25"></ng-icon>
+            <span class="text-xs text-[#B9A8F5]">Centenas de restaurantes perto de você</span>
+          </li>
+          <li class="flex items-center gap-4">
+            <ng-icon name="ionOptionsOutline" class="flex items-center" size="25"></ng-icon>
+            <span class="text-xs text-[#B9A8F5]">Filtros por categoria, preço e avaliação</span>
+          </li>
+          <li class="flex items-center gap-4">
+            <ng-icon name="ionPricetagsOutline" class="flex items-center" size="25"></ng-icon>
+            <span class="text-xs text-[#B9A8F5]">Cupons e ofertas exclusivas todo dia</span>
+          </li>
+        </ul>
+      </div>
+
+      <img
+        ngSrc="images/lettuce.png"
+        width=300
+        height=300 
+        alt="Prato de salada colorida com abacate, tomate e grão-de-bico"
+        class="order-1 h-64 w-full object-cover md:order-2 md:h-80"
+      />
+    </article>
+
+  </div>
+</section>

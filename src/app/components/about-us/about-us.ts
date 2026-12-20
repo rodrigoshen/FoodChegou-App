@@ -2,11 +2,11 @@ import { Component, PLATFORM_ID } from '@angular/core';
 import { NgOptimizedImage } from "@angular/common";
 import { Inject } from '@angular/core';
 import { isPlatformBrowser } from '@angular/common';
-import { Router } from '@angular/router';
+import { Router, RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-about-us',
-  imports: [NgOptimizedImage],
+  imports: [NgOptimizedImage, RouterLink],
   templateUrl: './about-us.html',
   styleUrl: './about-us.css',
 })
